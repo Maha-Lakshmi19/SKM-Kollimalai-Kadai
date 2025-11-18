@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKM-Kollimalai Kadai</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar d-none d-md-flex justify-content-between align-items-center px-4 py-2">
+    <div><i data-lucide="truck" class="me-2"></i> SKM-KOLLIMALAI KADAI</div>
+    <div><i data-lucide="mail" class="me-2"></i> skmkollimalai@gmail.com</div>
+    <div><i data-lucide="phone" class="me-2"></i> 8098153384</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <img src="./asset/logo.jpeg" alt="SKM-KOLLIMALAI KADAI" class="logo-img">
+        <span class="fw-bold text-white fs-4">SKM-Kollimalai Kadai</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">Contact</a></li>
+        </ul>
+        <div class="ms-3 d-flex align-items-center">
+          <a href="#gallery" class="btn btn-primary ms-3">Shop Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div id="heroCarousel" class="carousel slide h-100" data-bs-ride="false">
+  <div class="carousel-inner h-100">
+    <div class="carousel-item active h-100 hero-slide desktop-bg">
+      <div class="hero-overlay"></div>
+      <div class="container h-100 d-flex align-items-center justify-content-end">
+        <div class="hero-content text-white text-end me-5">
+          <h1 class="display-3 fw-bold">SKM-Kollimalai Kadai</h1>
+          <p class="lead">
+            From the lush Kollimalai hills to your dining table, we bring you spices that capture the essence of purity, tradition, and rich aroma. Discover flavors that make every dish unforgettable.
+          </p>
+          <a href="#gallery" class="btn-fancy">Shop Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item h-100 hero-slide" style="background-image: url('./asset/spicebg.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container h-100 d-flex align-items-center">
+        <div class="hero-content text-white">
+          <h1 class="display-3 fw-bold">Aromatic Spices</h1>
+          <p class="lead">
+            SKM-Kollimalai Kadai is more than a spice shop — it’s a journey into authentic taste, where handpicked spices and premium masalas bring life, warmth, and soul to your cooking.
+          </p>
+          <a href="#gallery" class="btn-fancy">Shop Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item h-100 hero-slide" style="background-image: url('./asset/spicebg3.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container h-100 d-flex align-items-center">
+        <div class="hero-content text-white">
+          <h1 class="display-3 fw-bold">Daily Spice Essentials</h1>
+          <p class="lead">
+            At SKM-Kollimalai Kadai, we believe good food begins with the right spices — pure, aromatic, and full of flavor. That’s why we bring you only the finest blends from the Kollimalai hills.
+          </p>
+          <a href="#gallery" class="btn-fancy">Shop Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features-section py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Why Choose SKM?</h2>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon mb-3"><i data-lucide="clock"></i></div>
+            <h4>Fast Delivery</h4>
+            <p class="text-muted">Quick delivery of fresh spices</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon mb-3"><i data-lucide="award"></i></div>
+            <h4>Premium Quality</h4>
+            <p class="text-muted">Authentic Kollimalai masalas</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon mb-3"><i data-lucide="tag"></i></div>
+            <h4>Best Offers</h4>
+            <p class="text-muted">Special spice packs & discounts</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-card">
+            <div class="feature-icon mb-3"><i data-lucide="grid"></i></div>
+            <h4>Wide Assortment</h4>
+            <p class="text-muted">100+ premium spices to choose from</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 section-title">Our Premium Collection</h2>
+    
+    <!-- First Row -->
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="gallery-item">
+          <div class="gallery-image" style="background-image: url('./asset/gro (2).jpg');">
+            <div class="gallery-overlay">
+              <!-- <h5>Red Chilli Powder</h5>
+              <p>Spicy and aromatic</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="gallery-item">
+          <div class="gallery-image" style="background-image: url('./asset/dry-fennel.jpg');">
+            <div class="gallery-overlay">
+              <!-- <h5>Fennel Seeds</h5>
+              <p>Fresh and flavorful</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="gallery-item">
+          <div class="gallery-image" style="background-image: url('./asset/gro3.jpg');">
+            <div class="gallery-overlay">
+              <!-- <h5>Coriander Powder</h5>
+              <p>Rich aroma for all dishes</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Second Row -->
+    <div class="row g-4 mt-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="gallery-item">
+          <div class="gallery-image" style="background-image: url('./asset/gro4.jpg');">
+            <div class="gallery-overlay">
+              <!-- <h5>Turmeric Powder</h5>
+              <p>Golden color & health benefits</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="gallery-item">
+          <div class="gallery-image" style="background-image: url('./asset/gro5.jpg');">
+            <div class="gallery-overlay">
+              <!-- <h5>Black Pepper</h5>
+              <p>Strong and pungent flavor</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="gallery-item">
+          <div class="gallery-image" style="background-image: url('./asset/gro6.jpg');">
+            <div class="gallery-overlay">
+              <!-- <h5>Cumin Seeds</h5>
+              <p>Earthy aroma for cooking</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Contact / Order Section -->
+  <section id="order" class="order-section py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title text-white">Get In Touch</h2>
+      <div class="row justify-content-center g-4">
+        <div class="col-lg-6">
+          <form class="glass-form p-5 rounded">
+            <div class="row g-3">
+              <div class="col-12"><input type="text" placeholder="Full Name" required></div>
+              <div class="col-12"><input type="email" placeholder="Email Address" required></div>
+              <div class="col-12"><input type="tel" placeholder="Phone Number" required></div>
+              <div class="col-12"><textarea placeholder="Message" required></textarea></div>
+              <div class="col-12 text-center"><button type="submit">Submit</button></div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6 map-col rounded">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31405.763145476118!2d79.16533552484958!3d10.284098039818254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b000f9dd696297d%3A0xc2bc762c31c9b7a9!2sPeravurani%2C%20Tamil%20Nadu%20614804!5e0!3m2!1sen!2sin!4v1759555271252!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <div class="d-flex align-items-center mb-3">
+            <a class="navbar-brand" href="#home"><img src="./asset/logo.jpeg" alt="SKM-KOLLIMALAI KADAI" class="logo-img"></a>
+          </div>
+          <h4 class="mb-0 text-white">SKM-Kollimalai Kadai</h4>
+          <p class="text-light">Your trusted spice partner delivering authentic Kollimalai masalas right to your kitchen.</p>
+          <div class="social-links mt-3">
+            <a href="#" class="social-icon"><i data-lucide="facebook"></i></a>
+            <a href="#" class="social-icon"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-icon"><i data-lucide="twitter"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="text-white mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#features" class="footer-link">Features</a></li>
+            <li><a href="#gallery" class="footer-link">Products</a></li>
+            <li><a href="#order" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <h5 class="text-white mb-3">Contact Us</h5>
+        <p class='text-light'><i data-lucide="map-pin" class="me-2"></i>277A, Peravurani, Avanam Road, Thanjavur, Tamil Nadu - 614 804</p>
+
+          <p class="text-light"><i data-lucide="phone" class="me-2"></i> 8098153384</p>
+          <p class="text-light"><i data-lucide="mail" class="me-2"></i> skmkollimalai@gmail.com</p>
+        </div>
+      </div>
+      <hr class="border-light my-4">
+      <div class="text-center text-light">
+        <p class="mb-0">&copy; 2025 SKM-Kollimalai Kadai. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
